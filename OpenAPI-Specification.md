@@ -1,16 +1,27 @@
 # OpenAPI Specification
 
+> 本專案承 [od2016](https://github.com/od2016/OpenAPI-Specification/blob/OpenAPI.next/versions/3.0.zhTW.md) 之正體中文翻譯成果，試圖持續將 OAS 3.0 文件更通順地表達，寫作風格將盡量依循 [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines) 。
+
+> 本文原文已更新至 OAS 3.0.0，而非 od2016 譯文中所參照的 3.0rc0
+
 #### Version 3.0.0
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [BCP 14](https://tools.ietf.org/html/bcp14) [RFC2119](https://tools.ietf.org/html/rfc2119) [RFC8174](https://tools.ietf.org/html/rfc8174) when, and only when, they appear in all capitals, as shown here.
 
+本文中以下的這些關鍵字，包含 "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", 與 "OPTIONAL" 只當它們以全大寫出現時，以 [BCP 14](https://tools.ietf.org/html/bcp14)、[RFC 2119](http://www.ietf.org/rfc/rfc2119.txt) 、[RFC8174](https://tools.ietf.org/html/rfc8174) 規格中的說明解釋之。
+
 This document is licensed under [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
+
+本文件以 [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) 授權。
 
 ## Introduction
 
 The OpenAPI Specification (OAS) defines a standard, language-agnostic interface to RESTful APIs which allows both humans and computers to discover and understand the capabilities of the service without access to source code, documentation, or through network traffic inspection. When properly defined, a consumer can understand and interact with the remote service with a minimal amount of implementation logic.
 
+OpenAPI Specification (簡稱 OAS) 對 RESTful API 定義了一套標準化且無語言差異的介面，它讓人類或電腦可以無須閱讀程式碼、文件或監聽網路傳輸，即可理解 API 能做到什麼。如果定義適當， API 使用者可以以最小的實作成本即可了解並與遠端的 API 服務互動。
+
 An OpenAPI definition can then be used by documentation generation tools to display the API, code generation tools to generate servers and clients in various programming languages, testing tools, and many other use cases.
+
 
 ## Table of Contents
 <!-- TOC depthFrom:1 depthTo:3 withLinks:1 updateOnSave:1 orderedList:0 -->
