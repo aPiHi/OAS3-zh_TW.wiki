@@ -22,6 +22,7 @@ OpenAPI Specification (簡稱 OAS) 對 RESTful API 定義了一套標準化且�
 
 An OpenAPI definition can then be used by documentation generation tools to display the API, code generation tools to generate servers and clients in various programming languages, testing tools, and many other use cases.
 
+接下來，文件產生工具可以使用 OpenAPI 定義來呈現 API 文件，它也可以被程式產生工具來生成各種不同程式語言實作的 API Server 與 Client ，另外也可用於測試工具等其他各種可能的應用。
 
 ## Table of Contents
 <!-- TOC depthFrom:1 depthTo:3 withLinks:1 updateOnSave:1 orderedList:0 -->
